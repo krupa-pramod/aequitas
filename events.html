@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurelia — Events</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html">Aurelia<span class="dot">.</span> <small>Foundation</small></a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
+      <ul class="nav-links">
+        <li><a href="index.html">Welcome</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html" aria-current="page">Events</a></li>
+        <li><a href="impact.html">Impact</a></li>
+        <li><a class="btn btn--gold" href="contribute.html">Contribute</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- INTRO -->
+    <section class="section section--tight" style="padding-top:clamp(3.5rem,7vw,5.5rem);">
+      <div class="wrap" style="max-width:760px;">
+        <p class="eyebrow">Events</p>
+        <h1 style="font-size:clamp(2.2rem,5vw,3.6rem);">Something is always <span class="lav-word">stirring</span>.</h1>
+        <p class="lead" style="margin-top:1.5rem;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Free unless noted; all welcome.</p>
+        <nav class="events-nav" aria-label="Jump to" style="margin-top:2rem;">
+          <a href="#now">Happening now</a>
+          <a href="#upcoming">Upcoming</a>
+          <a href="#past">Past</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- HAPPENING NOW -->
+    <section class="section section--tight" id="now">
+      <div class="wrap">
+        <div class="section-head"><p class="eyebrow">Happening now</p><h2>On this week.</h2></div>
+        <div class="event-list">
+          <article class="event event--live">
+            <div class="event__date"><div class="m">Jul</div><div class="d">19</div><div class="y">2026</div></div>
+            <div class="event__body">
+              <h3>Lorem Studio Open House</h3>
+              <div class="meta">All day · Main Gallery · Free entry</div>
+              <p>Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            </div>
+            <span class="tag tag--live">Live</span>
+          </article>
+          <article class="event event--live">
+            <div class="event__date"><div class="m">Jul</div><div class="d">17</div><div class="y">2026</div></div>
+            <div class="event__body">
+              <h3>Ipsum Residency Showcase</h3>
+              <div class="meta">Runs through Sun · Lower Hall</div>
+              <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</p>
+            </div>
+            <span class="tag tag--live">Live</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- UPCOMING -->
+    <section class="section section--tight section--lav" id="upcoming">
+      <div class="wrap">
+        <div class="section-head"><p class="eyebrow">Upcoming</p><h2>Save the date.</h2></div>
+        <div class="event-list">
+          <article class="event">
+            <div class="event__date"><div class="m">Aug</div><div class="d">02</div><div class="y">2026</div></div>
+            <div class="event__body">
+              <h3>Golden Hour Garden Concert</h3>
+              <div class="meta">6:30 PM · Courtyard · Donation entry</div>
+              <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat.</p>
+            </div>
+            <span class="tag tag--soon">Soon</span>
+          </article>
+          <article class="event">
+            <div class="event__date"><div class="m">Aug</div><div class="d">14</div><div class="y">2026</div></div>
+            <div class="event__body">
+              <h3>Makers' Market &amp; Mixer</h3>
+              <div class="meta">11:00 AM · Street Level · Free</div>
+              <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt.</p>
+            </div>
+            <span class="tag tag--soon">Soon</span>
+          </article>
+          <article class="event">
+            <div class="event__date"><div class="m">Sep</div><div class="d">05</div><div class="y">2026</div></div>
+            <div class="event__body">
+              <h3>Fellowship Announcement Night</h3>
+              <div class="meta">7:00 PM · Main Gallery · RSVP</div>
+              <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque.</p>
+            </div>
+            <span class="tag tag--soon">Soon</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAST -->
+    <section class="section section--tight" id="past">
+      <div class="wrap">
+        <div class="section-head"><p class="eyebrow">Past</p><h2>Recently wrapped.</h2></div>
+        <div class="event-list">
+          <article class="event event--past">
+            <div class="event__date"><div class="m">Jun</div><div class="d">21</div><div class="y">2026</div></div>
+            <div class="event__body">
+              <h3>Solstice Lantern Walk</h3>
+              <div class="meta">Sold out · 240 attended</div>
+              <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit.</p>
+            </div>
+            <span class="tag tag--past">Past</span>
+          </article>
+          <article class="event event--past">
+            <div class="event__date"><div class="m">May</div><div class="d">30</div><div class="y">2026</div></div>
+            <div class="event__body">
+              <h3>Spring Grant Recipients Salon</h3>
+              <div class="meta">Members' evening</div>
+              <p>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium.</p>
+            </div>
+            <span class="tag tag--past">Past</span>
+          </article>
+          <article class="event event--past">
+            <div class="event__date"><div class="m">Apr</div><div class="d">12</div><div class="y">2026</div></div>
+            <div class="event__body">
+              <h3>Ipsum Film Series: Finale</h3>
+              <div class="meta">Screening + Q&amp;A</div>
+              <p>Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe.</p>
+            </div>
+            <span class="tag tag--past">Past</span>
+          </article>
+        </div>
+        <div style="margin-top:2rem;"><a class="btn btn--ghost" href="#">Browse the full archive</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div>
+          <a class="brand" href="index.html">Aurelia<span class="dot">.</span></a>
+          <p style="margin-top:1rem;max-width:34ch;font-size:0.95rem;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. A foundation for makers and neighbours.</p>
+        </div>
+        <div><h4>Explore</h4><ul><li><a href="index.html">Welcome</a></li><li><a href="about.html">About</a></li><li><a href="events.html">Events</a></li><li><a href="impact.html">Impact</a></li><li><a href="contribute.html">Contribute</a></li></ul></div>
+        <div><h4>Visit</h4><ul><li><a href="#">12 Lorem Street</a></li><li><a href="#">Ipsum City</a></li><li><a href="#">Open Tue–Sun</a></li></ul></div>
+        <div><h4>Stay close</h4><ul><li><a href="#">Newsletter</a></li><li><a href="#">Instagram</a></li><li><a href="#">hello@aurelia.org</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Aurelia Foundation. Placeholder content.</span><span>Privacy · Terms</span></div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

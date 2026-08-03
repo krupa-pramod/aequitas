@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurelia — Contribute</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html">Aurelia<span class="dot">.</span> <small>Foundation</small></a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
+      <ul class="nav-links">
+        <li><a href="index.html">Welcome</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="impact.html">Impact</a></li>
+        <li><a class="btn btn--gold" href="contribute.html" aria-current="page">Contribute</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__glow"></div>
+      <div class="hero__glow hero__glow--gold"></div>
+      <div class="wrap" style="padding-block:clamp(3.5rem,9vw,6rem);">
+        <p class="eyebrow">Contribute</p>
+        <h1 style="max-width:17ch;">Give what you can — <span class="gold-word">money</span> or <span class="lav-word">time</span>.</h1>
+        <p class="lead" style="margin-top:1.5rem;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Both keep the doors open and the lights warm.</p>
+        <nav class="events-nav" aria-label="Jump to" style="margin-top:2rem;">
+          <a href="#give">Make a gift</a>
+          <a href="#volunteer">Join the team</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- GIVE -->
+    <section class="section" id="give">
+      <div class="wrap donate-grid">
+        <!-- left: story + tiers -->
+        <div>
+          <p class="eyebrow">Give</p>
+          <h2>Choose the shape of your support.</h2>
+          <p style="color:var(--muted);margin:1rem 0 2rem;max-width:52ch;">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+
+          <div class="tiers">
+            <div class="tier">
+              <div class="amt">$25</div>
+              <div class="who">Friend</div>
+              <p style="color:var(--muted);font-size:0.85rem;margin-top:0.6rem;">Lorem ipsum dolor sit.</p>
+            </div>
+            <div class="tier tier--featured">
+              <div class="amt">$75</div>
+              <div class="who">Patron</div>
+              <p style="color:var(--muted);font-size:0.85rem;margin-top:0.6rem;">Consectetur adipiscing.</p>
+            </div>
+            <div class="tier">
+              <div class="amt">$250</div>
+              <div class="who">Benefactor</div>
+              <p style="color:var(--muted);font-size:0.85rem;margin-top:0.6rem;">Sed do eiusmod tempor.</p>
+            </div>
+          </div>
+
+          <div style="margin-top:2.5rem;padding-top:2rem;border-top:1px solid var(--line);">
+            <h3 style="font-size:1.15rem;margin-bottom:0.6rem;">What your gift funds</h3>
+            <p style="color:var(--muted);max-width:52ch;">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.</p>
+          </div>
+        </div>
+
+        <!-- right: donation form -->
+        <div class="donate-card">
+          <p class="eyebrow">Give today</p>
+          <h3 style="font-size:1.5rem;margin-bottom:0.4rem;">Make a donation</h3>
+          <p style="font-size:0.92rem;color:rgba(250,247,241,0.7);margin-bottom:0.5rem;">Secure &amp; tax-deductible. Placeholder form.</p>
+
+          <div class="amounts" role="group" aria-label="Choose an amount">
+            <button type="button" class="amount-btn" data-amount="25">$25</button>
+            <button type="button" class="amount-btn" data-amount="75" aria-pressed="true">$75</button>
+            <button type="button" class="amount-btn" data-amount="250">$250</button>
+          </div>
+
+          <div class="field">
+            <label for="custom">Or enter an amount</label>
+            <input id="custom" type="text" inputmode="decimal" placeholder="$ 100" />
+          </div>
+
+          <div class="field">
+            <label for="freq">Frequency</label>
+            <select id="freq">
+              <option value="one-time">One time</option>
+              <option value="monthly">Monthly</option>
+              <option value="yearly">Yearly</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" type="text" placeholder="Lorem Ipsum" autocomplete="name" />
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="you@example.com" autocomplete="email" />
+          </div>
+
+          <label class="toggle-row" style="margin:0.5rem 0 0.25rem;">
+            <input type="checkbox" id="cover-fees" checked />
+            <span>Add a little extra to cover processing fees.</span>
+          </label>
+
+          <div class="donate-total" id="total-row">
+            <span>Total today</span>
+            <strong id="total-amount">$75.00</strong>
+          </div>
+
+          <p class="form-msg" id="form-msg" role="status" aria-live="polite" hidden></p>
+
+          <button type="button" class="btn btn--gold" id="donate-btn">Donate <span id="btn-amount">$75.00</span></button>
+          <p class="donate-note">Aurelia is a placeholder 501(c)(3). This demo validates the form but does not process real payments.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- VOLUNTEER -->
+    <section class="section section--lav" id="volunteer">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Volunteer</p>
+          <h2>Join the team.</h2>
+          <p style="color:var(--muted);margin-top:0.75rem;max-width:54ch;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. A few hours a month makes more difference than you'd think.</p>
+        </div>
+
+        <div class="role-grid" style="margin-bottom:3rem;">
+          <article class="role">
+            <div class="commit">2–4 hrs / week</div>
+            <h3>Event crew</h3>
+            <p>Set up, welcome guests, and help evenings run smoothly. Sed do eiusmod tempor incididunt.</p>
+          </article>
+          <article class="role">
+            <div class="commit">Flexible</div>
+            <h3>Studio mentor</h3>
+            <p>Share a craft with a resident or run a short workshop. Ut enim ad minim veniam quis.</p>
+          </article>
+          <article class="role">
+            <div class="commit">Remote</div>
+            <h3>Comms &amp; design</h3>
+            <p>Help with the newsletter, photos, and social posts. Duis aute irure dolor in reprehenderit.</p>
+          </article>
+          <article class="role">
+            <div class="commit">Seasonal</div>
+            <h3>Grants reader</h3>
+            <p>Read applications and help shortlist each season. Excepteur sint occaecat cupidatat non proident.</p>
+          </article>
+          <article class="role">
+            <div class="commit">One-off</div>
+            <h3>Skilled trades</h3>
+            <p>Lend a hand with repairs, builds, and installs. Nemo enim ipsam voluptatem quia voluptas.</p>
+          </article>
+          <article class="role">
+            <div class="commit">Ongoing</div>
+            <h3>Community host</h3>
+            <p>Open the space and greet neighbours on quiet days. At vero eos et accusamus et iusto.</p>
+          </article>
+        </div>
+
+        <div class="donate-grid">
+          <div>
+            <h3 style="font-size:1.35rem;margin-bottom:0.6rem;">Why people stay</h3>
+            <p style="color:var(--muted);max-width:52ch;margin-bottom:1.25rem;">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam.</p>
+            <div class="values" style="grid-template-columns:1fr 1fr;">
+              <div class="value"><h3>Real skills</h3><p>Lorem ipsum dolor sit amet consectetur.</p></div>
+              <div class="value"><h3>Good company</h3><p>Ut enim ad minim veniam quis nostrud.</p></div>
+              <div class="value"><h3>A say in it</h3><p>Duis aute irure dolor in reprehenderit.</p></div>
+              <div class="value"><h3>Free coffee</h3><p>Excepteur sint occaecat cupidatat non.</p></div>
+            </div>
+          </div>
+
+          <!-- volunteer interest form -->
+          <div class="donate-card">
+            <p class="eyebrow">Express interest</p>
+            <h3 style="font-size:1.5rem;margin-bottom:0.4rem;">Tell us about you</h3>
+            <p style="font-size:0.92rem;color:rgba(250,247,241,0.7);margin-bottom:1.2rem;">We'll be in touch within a week. No commitment yet.</p>
+
+            <div class="field">
+              <label for="v-name">Full name</label>
+              <input id="v-name" type="text" placeholder="Lorem Ipsum" autocomplete="name" />
+            </div>
+            <div class="field">
+              <label for="v-email">Email</label>
+              <input id="v-email" type="email" placeholder="you@example.com" autocomplete="email" />
+            </div>
+            <div class="field">
+              <label for="v-role">Where you'd like to help</label>
+              <select id="v-role">
+                <option value="">Choose an area…</option>
+                <option>Event crew</option>
+                <option>Studio mentor</option>
+                <option>Comms &amp; design</option>
+                <option>Grants reader</option>
+                <option>Skilled trades</option>
+                <option>Community host</option>
+                <option>Wherever I'm needed</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="v-avail">Availability</label>
+              <select id="v-avail">
+                <option>A few hours a month</option>
+                <option>Weekly</option>
+                <option>Event days only</option>
+                <option>Remote / from home</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="v-note">Anything to add? (optional)</label>
+              <input id="v-note" type="text" placeholder="Skills, questions, when you're free…" />
+            </div>
+
+            <p class="form-msg" id="v-msg" role="status" aria-live="polite" hidden></p>
+
+            <button type="button" class="btn btn--gold" id="v-btn">Send interest</button>
+            <p class="donate-note">Placeholder form — submissions aren't stored. Wire it to email or a form service to go live.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OTHER WAYS -->
+    <section class="section section--tight">
+      <div class="wrap">
+        <div class="section-head"><p class="eyebrow">Other ways to help</p><h2>Beyond a one-off gift.</h2></div>
+        <div class="feature-grid">
+          <article class="feature"><div class="num">Monthly</div><h3>Become a sustainer</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.</p></article>
+          <article class="feature"><div class="num">Legacy</div><h3>Remember us in a will</h3><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p></article>
+          <article class="feature"><div class="num">Match</div><h3>Double it at work</h3><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div>
+          <a class="brand" href="index.html">Aurelia<span class="dot">.</span></a>
+          <p style="margin-top:1rem;max-width:34ch;font-size:0.95rem;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. A foundation for makers and neighbours.</p>
+        </div>
+        <div><h4>Explore</h4><ul><li><a href="index.html">Welcome</a></li><li><a href="about.html">About</a></li><li><a href="events.html">Events</a></li><li><a href="impact.html">Impact</a></li><li><a href="contribute.html">Contribute</a></li></ul></div>
+        <div><h4>Visit</h4><ul><li><a href="#">12 Lorem Street</a></li><li><a href="#">Ipsum City</a></li><li><a href="#">Open Tue–Sun</a></li></ul></div>
+        <div><h4>Stay close</h4><ul><li><a href="#">Newsletter</a></li><li><a href="#">Instagram</a></li><li><a href="#">hello@aurelia.org</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Aurelia Foundation. Placeholder content.</span><span>Privacy · Terms</span></div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+    const validEmail = v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    const money = n => '$' + n.toFixed(2);
+
+    // ================= DONATION FORM =================
+    const buttons   = document.querySelectorAll('.amount-btn');
+    const custom    = document.getElementById('custom');
+    const freq      = document.getElementById('freq');
+    const coverFees = document.getElementById('cover-fees');
+    const totalEl   = document.getElementById('total-amount');
+    const btnAmount = document.getElementById('btn-amount');
+    const donateBtn = document.getElementById('donate-btn');
+    const nameEl    = document.getElementById('name');
+    const emailEl   = document.getElementById('email');
+    const msg       = document.getElementById('form-msg');
+
+    const FEE_RATE = 0.029, FEE_FLAT = 0.30;
+
+    function baseAmount() {
+      const active = document.querySelector('.amount-btn[aria-pressed="true"]');
+      if (active) return parseFloat(active.dataset.amount);
+      const typed = parseFloat((custom.value || '').replace(/[^0-9.]/g, ''));
+      return isNaN(typed) ? 0 : typed;
+    }
+    function totalAmount() {
+      const base = baseAmount();
+      if (base <= 0) return 0;
+      return coverFees.checked ? (base + FEE_FLAT) / (1 - FEE_RATE) : base;
+    }
+    function refreshTotal() {
+      const total = totalAmount();
+      totalEl.textContent = money(total);
+      btnAmount.textContent = total > 0 ? money(total) : '';
+    }
+    buttons.forEach(b => b.addEventListener('click', () => {
+      buttons.forEach(x => x.setAttribute('aria-pressed', 'false'));
+      b.setAttribute('aria-pressed', 'true');
+      custom.value = '';
+      setMsg(msg, '', null);
+      refreshTotal();
+    }));
+    custom.addEventListener('input', () => {
+      buttons.forEach(x => x.setAttribute('aria-pressed', 'false'));
+      setMsg(msg, '', null);
+      refreshTotal();
+    });
+    coverFees.addEventListener('change', refreshTotal);
+
+    donateBtn.addEventListener('click', () => {
+      const gift = baseAmount();
+      if (gift <= 0)                  return setMsg(msg, 'Please choose or enter a donation amount.', false);
+      if (!nameEl.value.trim())       return setMsg(msg, 'Please enter your name.', false);
+      if (!validEmail(emailEl.value)) return setMsg(msg, 'Please enter a valid email address.', false);
+
+      const label = freq.value.replace('-', ' ');
+      const total = totalAmount();
+      // Real payment would begin here (e.g. Stripe Checkout redirect).
+      setMsg(msg, `Thank you, ${nameEl.value.trim().split(' ')[0]}! Your ${label} gift of ${money(total)} is ready — connect a payment provider to complete it.`, true);
+      donateBtn.textContent = 'Ready ✓';
+    });
+    refreshTotal();
+
+    // ================= VOLUNTEER FORM =================
+    const vName  = document.getElementById('v-name');
+    const vEmail = document.getElementById('v-email');
+    const vRole  = document.getElementById('v-role');
+    const vAvail = document.getElementById('v-avail');
+    const vBtn   = document.getElementById('v-btn');
+    const vMsg   = document.getElementById('v-msg');
+
+    vBtn.addEventListener('click', () => {
+      if (!vName.value.trim())         return setMsg(vMsg, 'Please enter your name.', false);
+      if (!validEmail(vEmail.value))   return setMsg(vMsg, 'Please enter a valid email address.', false);
+      if (!vRole.value)                return setMsg(vMsg, 'Please pick where you\u2019d like to help.', false);
+
+      // Real submit would post to email/a form service here.
+      setMsg(vMsg, `Thanks, ${vName.value.trim().split(' ')[0]}! We\u2019ve noted your interest in "${vRole.value}" (${vAvail.value.toLowerCase()}). We\u2019ll reach out soon.`, true);
+      vBtn.textContent = 'Sent ✓';
+    });
+
+    // shared message helper
+    function setMsg(el, text, ok) {
+      if (ok === null || !text) { el.hidden = true; return; }
+      el.hidden = false;
+      el.textContent = text;
+      el.className = 'form-msg ' + (ok ? 'form-msg--ok' : 'form-msg--err');
+    }
+  </script>
+</body>
+</html>
